@@ -62,7 +62,7 @@ data:extend(
 						frame_count = 32,
 						width = 30,
 						height = 20,
-						animation_speed = 0.5,
+						animation_speed = 1,
 						scale = 0.5
 					}
 				},
@@ -79,7 +79,7 @@ data:extend(
 						frame_count = 32,
 						width = 30,
 						height = 20,
-						animation_speed = 0.5,
+						animation_speed = 1,
 						scale = 0.5
 					}
 				},

@@ -1,4 +1,14 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.3.3
+Date: 07. 12. 2026
+  Changes:
+    - Rearranged order of various recipes
+    - Syn-gas-from-methane-gas is now factoriopedia_alternative of syn-gas
+  Optimizations:
+    - Increased animation speed for chemical-reactor
+    - Adjusted icons for syn-gas-from-methane-gas, syn-gas-from-wood and solid-fuel-from-methane-gas
+    - Set minimum_temperature for steam in syn-gas-from-methane-gas and syn-gas-from-wood recipes if enabled
+---------------------------------------------------------------------------------------------------
 Version: 0.3.2
 Date: 18. 07. 2026
   Bugfixes:

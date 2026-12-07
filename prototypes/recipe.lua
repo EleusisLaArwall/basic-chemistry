@@ -58,7 +58,8 @@ else
 			name = "bc-syn-gas",
 			categories = {"chemistry"},
 			subgroup = "fluid-recipes",
-			order = "a[rng-processing]-a[a-syn-gas]",
+--			order = "a[rng-processing]-a[a-syn-gas]",
+			order = "a[rng-processing]-c[syn-gas]-c[syn-gas-from-coal]",
 			enabled = false,
 			allow_productivity = true,
 			energy_required = bc_settings.bc_fc_syn_gas_energy,--2,
@@ -180,7 +181,8 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			},
 			categories = {"oil-processing"},
 			subgroup = "fluid-recipes",
-			order = "a[rng-processing]-a[bas-natural-gas-processing]",
+--			order = "a[rng-processing]-a[bas-natural-gas-processing]",
+			order = "a[rng-processing]-d[natural-gas-processing]-c[basic]",
 			enabled = false,
 			allow_productivity = true,
 			energy_required = bc_settings.bc_fc_basic_natural_gas_processing_energy,
@@ -205,7 +207,8 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			},
 			categories = {"oil-processing"},
 			subgroup = "fluid-recipes",
-			order = "a[rng-processing]-b[adv-natural-gas-processing]",
+--			order = "a[rng-processing]-b[adv-natural-gas-processing]",
+			order = "a[rng-processing]-d[natural-gas-processing]-d[advanced]",
 			enabled = false,
 			allow_productivity = true,
 			energy_required = bc_settings.bc_fc_advanced_natural_gas_processing_energy,
@@ -225,26 +228,24 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			type = "recipe",
 			name = "bc-syn-gas-from-methane-gas",
 --			icon = "__basic-chemistry__/graphics/icons/syn-gas-from-methane-gas.png",
--- 			icons = {
--- 				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.3125, shift={0, -7}},
--- 				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.25, shift={-8, 8}, draw_background=true},
--- 				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.25, shift={8, 8}, draw_background=true}
--- 			},
 			icons = {
-				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.375, shift={4,4}},
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.3125, shift={-6,-6}, draw_background=true}
---				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25, shift={-8,-8}, draw_background=true}
+				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png"},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, -8}, draw_background=true, floating=true}
+-- 				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.375, shift={4,4}},
+-- 				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.3125, shift={-6,-6}, draw_background=true}
 			},
 			categories = {"chemistry"},
 			subgroup = "fluid-recipes",
 --			order = "a[rng-processing]-c[syn-gas-from-methane-gas]",
-			order = "b[fluid-chemistry]-b[syn-gas-from-methane-gas]",
+--			order = "b[fluid-chemistry]-b[syn-gas-from-methane-gas]",
+			order = "a[rng-processing]-c[syn-gas]-d[syn-gas-from-methane-gas]",
+			factoriopedia_alternative = "bc-syn-gas",
 			enabled = false,
 			allow_productivity = true,
 			energy_required = bc_settings.bc_fc_syn_gas_from_methane_gas_energy,
 			ingredients =
 			{
-				{type = "fluid", name = bc_settings.bc_syngas_ing_lqd_name, amount = bc_settings.bc_fc_syn_gas_from_methane_gas_water},
+				{type = "fluid", name = bc_settings.bc_syngas_ing_lqd_name, amount = bc_settings.bc_fc_syn_gas_from_methane_gas_water, minimum_temperature = bc_settings.bc_syngas_ing_lqd_min_temp},
 				{type = "fluid", name = bc_settings.bc_methane_gas_name, amount = bc_settings.bc_fc_syn_gas_from_methane_gas_methane_gas}
 			},
 			results =
@@ -298,8 +299,8 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			name = "bc-solid-fuel-from-methane-gas",
 --			icon = "__basic-chemistry__/graphics/icons/solid-fuel-from-methane-gas.png",
 			icons = {
-				{icon="__base__/graphics/icons/solid-fuel.png", scale=0.5},
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-7, -7}, draw_background=true},
+				{icon="__base__/graphics/icons/solid-fuel.png"},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, -8}, draw_background=true, floating=true},
 			},
 			categories = {"chemistry"},
 			subgroup = "fluid-recipes",
@@ -403,12 +404,15 @@ if bc_settings.bc_fc_syn_gas_from_wood > 0 then
 			type = "recipe",
 			name = "bc-syn-gas-from-wood",
 			icons = {
-				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.375, shift={4,4}},
-				{icon="__base__/graphics/icons/wood.png", scale=0.3125, shift={-6,-6}, draw_background=true}
+				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png"},
+				{icon="__base__/graphics/icons/wood.png", scale=0.25, shift={-8,-8}, draw_background=true, floating=true}
+-- 				{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.375, shift={4,4}},
+-- 				{icon="__base__/graphics/icons/wood.png", scale=0.3125, shift={-6,-6}, draw_background=true}
 			},
 			categories = {"chemistry"},
 			subgroup = "fluid-recipes",
-			order = "a[rng-processing]-a[b-syn-gas]",
+--			order = "a[rng-processing]-a[b-syn-gas]",
+			order = "a[rng-processing]-c[syn-gas]-e[syn-gas-from-wood]",
 			factoriopedia_alternative = "bc-syn-gas",
 			enabled = false,
 			allow_productivity = true,
@@ -416,7 +420,7 @@ if bc_settings.bc_fc_syn_gas_from_wood > 0 then
 			ingredients =
 			{
 				{type = "item", name = "wood", amount = bc_settings.bc_fc_syn_gas_from_wood},
-				{type = "fluid", name = bc_settings.bc_syngas_ing_lqd_name, amount = bc_settings.bc_fc_syn_gas_from_wood_water}
+				{type = "fluid", name = bc_settings.bc_syngas_ing_lqd_name, amount = bc_settings.bc_fc_syn_gas_from_wood_water, minimum_temperature = bc_settings.bc_syngas_ing_lqd_min_temp}
 			},
 			results =
 			{

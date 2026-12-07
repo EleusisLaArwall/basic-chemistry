@@ -24,7 +24,7 @@ bc_settings.bc_synthetic_plate_icon = settings.startup["bc-synthetic-plate-icon"
 bc_settings.bc_fc_overwrite = settings.startup["bc-fc-overwrite"].value
 --bc_settings. = settings.startup[""].value
 
---	Default 1. Sclae cloud-based icons
+--	Default scale = 1 cloud-based icons
 if string.find(bc_settings.bc_syn_gas_icon, "cloud") then
 	bc_settings.bc_syn_gas_icon_scale = 1.2
 end
