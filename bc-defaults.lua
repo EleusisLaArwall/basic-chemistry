@@ -13,6 +13,8 @@ local bc_defaults = {
 	bc_syn_gas_icon = "atoms",
 	bc_methane_gas_icon = "atoms",
 	bc_synthetic_plate_icon = "bar-brown",
+	bc_petroleum_gas_icon = "stock",
+	bc_sulfuric_acid_icon = "stock",
 	bc_fc_overwrite = false,
 -- ================================================== Full Control
 	bc_fc_overwrite_methane_gas_name = false,
@@ -90,7 +92,10 @@ local bc_defaults = {
 	bc_fluid_box_petroleum_gas = 3,
 	bc_fluid_auto_barrel_syn_gas = true,
 	bc_fluid_auto_barrel_natural_gas = true,
-	bc_fluid_auto_barrel_methane_gas = true
+	bc_fluid_auto_barrel_methane_gas = true,
+	bc_petroleum_gas_icon_scale = 1,
+	bc_petroleum_gas_icon_path = "__base__/graphics/icons/fluid/petroleum-gas.png",
+	bc_sulfuric_acid_icon_path = "__base__/graphics/icons/fluid/sulfuric-acid.png"
 }
 
 return bc_defaults

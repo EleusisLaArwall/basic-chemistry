@@ -83,6 +83,42 @@ data:extend(
 		name = "bc-natural-gas",
 		filename = "__basic-chemistry__/graphics/icons/natural-gas.png",
 		size = 64
+	},
+	{
+		type = "sprite",
+		name = "bc-petroleum-gas-stock",
+		filename = "__base__/graphics/icons/fluid/petroleum-gas.png",
+		size = 64
+	},
+	{
+		type = "sprite",
+		name = "bc-petroleum-gas-cloud",
+		filename = "__basic-chemistry__/graphics/icons/petroleum-gas-cloud.png",
+		size = 64
+	},
+	{
+		type = "sprite",
+		name = "bc-petroleum-gas-cloud-atoms",
+		filename = "__basic-chemistry__/graphics/icons/petroleum-gas-cloud-atoms.png",
+		size = 64
+	},
+	{
+		type = "sprite",
+		name = "bc-sulfuric-acid-stock",
+		filename = "__base__/graphics/icons/fluid/sulfuric-acid.png",
+		size = 64
+	},
+	{
+		type = "sprite",
+		name = "bc-sulfuric-acid-drop",
+		filename = "__basic-chemistry__/graphics/icons/sulfuric-acid-drop.png",
+		size = 64
+	},
+	{
+		type = "sprite",
+		name = "bc-sulfuric-acid-drop-atoms",
+		filename = "__basic-chemistry__/graphics/icons/sulfuric-acid-drop-atoms.png",
+		size = 64
 	}
 }
 )

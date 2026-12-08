@@ -21,6 +21,8 @@ bc_settings.bc_extractor_pump = settings.startup["bc-extractor-pump"].value
 bc_settings.bc_syn_gas_icon = settings.startup["bc-syn-gas-icon"].value
 bc_settings.bc_methane_gas_icon = settings.startup["bc-methane-gas-icon"].value
 bc_settings.bc_synthetic_plate_icon = settings.startup["bc-synthetic-plate-icon"].value
+bc_settings.bc_petroleum_gas_icon = settings.startup["bc-petroleum-gas-icon"].value
+bc_settings.bc_sulfuric_acid_icon = settings.startup["bc-sulfuric-acid-icon"].value
 bc_settings.bc_fc_overwrite = settings.startup["bc-fc-overwrite"].value
 --bc_settings. = settings.startup[""].value
 
@@ -30,6 +32,9 @@ if string.find(bc_settings.bc_syn_gas_icon, "cloud") then
 end
 if string.find(bc_settings.bc_methane_gas_icon, "cloud") then
 	bc_settings.bc_methane_gas_icon_scale = 1.2
+end
+if string.find(bc_settings.bc_petroleum_gas_icon, "cloud") then
+	bc_settings.bc_petroleum_gas_icon_scale = 1.2
 end
 
 if mods["fdsl"] then
@@ -53,6 +58,14 @@ end
 if bc_settings.bc_syngas_ing_lqd then
 	bc_settings.bc_syngas_ing_lqd_name = "steam"
 	bc_settings.bc_syngas_ing_lqd_min_temp = 165
+end
+
+--	Icon path for petroleum-gas and sulfuric-acid
+if bc_settings.bc_petroleum_gas_icon ~= "stock" then
+	bc_settings.bc_petroleum_gas_icon_path = "__basic-chemistry__/graphics/icons/petroleum-gas-" .. bc_settings.bc_petroleum_gas_icon .. ".png"
+end
+if bc_settings.bc_sulfuric_acid_icon ~= "stock" then
+	bc_settings.bc_sulfuric_acid_icon_path = "__basic-chemistry__/graphics/icons/sulfuric-acid-" .. bc_settings.bc_sulfuric_acid_icon .. ".png"
 end
 
 -- Read Full Control Mod Settings (unless defaults is checked)

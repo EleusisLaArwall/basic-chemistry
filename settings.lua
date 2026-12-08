@@ -57,7 +57,7 @@ data:extend({
 		name = "bc-syn-gas-icon",
 		setting_type = "startup",
 		default_value = bc_defaults.bc_syn_gas_icon,
-		allowed_values = { "atoms", "cloud-atoms", "cloud", "classic"},
+		allowed_values = {"atoms", "cloud-atoms", "cloud", "classic"},
 		order = "f[visual]-c"
 	},
 	{
@@ -65,7 +65,7 @@ data:extend({
 		name = "bc-methane-gas-icon",
 		setting_type = "startup",
 		default_value = bc_defaults.bc_methane_gas_icon,
-		allowed_values = { "atoms", "cloud-atoms", "cloud"},
+		allowed_values = {"atoms", "cloud-atoms", "cloud"},
 		order = "f[visual]-d"
 	},
 	{
@@ -75,6 +75,22 @@ data:extend({
 		default_value = bc_defaults.bc_synthetic_plate_icon,--"bar-brown",
 		allowed_values = {"bar-brown", "bar-white", "plate-classic", "plate-saf", "plate-brown", "plate-white"},
 		order = "f[visual]-f"
+	},
+	{
+		type = "string-setting",
+		name = "bc-petroleum-gas-icon",
+		setting_type = "startup",
+		default_value = bc_defaults.bc_petroleum_gas_icon,
+		allowed_values = {"stock", "cloud-atoms", "cloud"},
+		order = "f[visual]-h"
+	},
+	{
+		type = "string-setting",
+		name = "bc-sulfuric-acid-icon",
+		setting_type = "startup",
+		default_value = bc_defaults.bc_sulfuric_acid_icon,
+		allowed_values = {"stock", "drop-atoms", "drop"},
+		order = "f[visual]-j"
 	},
 	{
 		type = "bool-setting",

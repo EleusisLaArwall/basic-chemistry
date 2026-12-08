@@ -176,8 +176,9 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			name = "bc-bas-natural-gas-processing",
 --			icon = "__basic-chemistry__/graphics/icons/basic-natural-gas-processing.png",
 			icons = {
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.3125*bc_settings.bc_methane_gas_icon_scale, shift={0, 7}},
-				{icon="__basic-chemistry__/graphics/icons/natural-gas.png", scale=0.375, shift={0, -5}, draw_background=true}
+				{icon="__basic-chemistry__/graphics/icons/empty.png"},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.3125*bc_settings.bc_methane_gas_icon_scale, shift={0, 7}, draw_background=true, floating=true},
+				{icon="__basic-chemistry__/graphics/icons/natural-gas.png", scale=0.375, shift={0, -5}, draw_background=true, floating=true}
 			},
 			categories = {"oil-processing"},
 			subgroup = "fluid-recipes",
@@ -201,9 +202,10 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			name = "bc-adv-natural-gas-processing",
 --			icon = "__basic-chemistry__/graphics/icons/advanced-natural-gas-processing.png",
 			icons = {
-				{icon="__basic-chemistry__/graphics/icons/natural-gas.png", scale=0.375, shift={0, -5}},
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, 8}, draw_background=true},
-				{icon="__base__/graphics/icons/fluid/petroleum-gas.png", scale=0.25, shift={8, 8}, draw_background=true}
+				{icon="__basic-chemistry__/graphics/icons/empty.png"},
+				{icon="__basic-chemistry__/graphics/icons/natural-gas.png", scale=0.375, shift={0, -5}, draw_background=true, floating=true},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, 8}, draw_background=true, floating=true},
+				{icon=bc_settings.bc_petroleum_gas_icon_path, scale=0.25*bc_settings.bc_petroleum_gas_icon_scale, shift={8, 8}, draw_background=true, floating=true}
 			},
 			categories = {"oil-processing"},
 			subgroup = "fluid-recipes",
@@ -266,9 +268,10 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			name = "bc-petroleum-gas-cracking",
 --			icon = "__basic-chemistry__/graphics/icons/petroleum-gas-cracking.png",
 			icons = {
-				{icon="__base__/graphics/icons/fluid/petroleum-gas.png", scale=0.375, shift={0, -6}},
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, 8}, draw_background=true},
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={8, 8}, draw_background=true}
+				{icon="__basic-chemistry__/graphics/icons/empty.png"},
+				{icon=bc_settings.bc_petroleum_gas_icon_path, scale=0.375*bc_settings.bc_petroleum_gas_icon_scale, shift={0, -6}, draw_background=true, floating=true},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, 8}, draw_background=true, floating=true},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={8, 8}, draw_background=true, floating=true}
 			},
 			categories = {"chemistry"},
 			subgroup = "fluid-recipes",
@@ -335,9 +338,10 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 				name = "bc-petroleum-gas-from-methane-gas",
 --				icon = "__basic-chemistry__/graphics/icons/petroleum-gas-from-methane-gas.png",
 				icons = {
-					{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, -8}, draw_background=true},
-					{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.25*bc_settings.bc_syn_gas_icon_scale, shift={8, -8}, draw_background=true},
-					{icon="__base__/graphics/icons/fluid/petroleum-gas.png", scale=0.375, shift={0, 8}, draw_background=true}
+					{icon="__basic-chemistry__/graphics/icons/empty.png"},
+					{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, -8}, draw_background=true, floating=true},
+					{icon="__basic-chemistry__/graphics/icons/syn-gas-" .. bc_settings.bc_syn_gas_icon .. ".png", scale=0.25*bc_settings.bc_syn_gas_icon_scale, shift={8, -8}, draw_background=true, floating=true},
+					{icon=bc_settings.bc_petroleum_gas_icon_path, scale=0.375*bc_settings.bc_petroleum_gas_icon_scale, shift={0, 8}, draw_background=true, floating=true}
 				},
 				categories = {"chemistry"},
 				subgroup = "fluid-recipes",
