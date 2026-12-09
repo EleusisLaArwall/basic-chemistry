@@ -47,6 +47,14 @@ data:extend({
 	},
 	{
 		type = "bool-setting",
+		name = "bc-petroleum-gas-from-methane-gas",
+		setting_type = "startup",
+--		hidden = bc_full_control,
+		default_value = bc_defaults.bc_petroleum_gas_from_methane_gas,--false,
+		order = "i[recipe]-f-g"
+	},
+	{
+		type = "bool-setting",
 		name = "bc-extractor-pump",
 		setting_type = "startup",
 		default_value = bc_defaults.bc_extractor_pump,--false,
@@ -179,6 +187,14 @@ data:extend({
 		hidden = bc_full_control,
 		default_value = bc_defaults.bc_fc_color_methane_gas_flow,
 		order = "x[settings]-fc-f[visual]-c[color]-i[methane-gas]-f[flow]"
+	},
+	{
+		type = "bool-setting",
+		name = "bc-fc-overwrite-stock-oil-recipe-icons",
+		setting_type = "startup",
+		hidden = bc_full_control,
+		default_value = bc_defaults.bc_fc_overwrite_stock_oil_recipe_icons,
+		order = "x[settings]-fc-f[visual]-f[icon]-c[stock-oil-recipe]"
 	},
 	--base-recipe-changes
 	{
@@ -553,14 +569,6 @@ data:extend({
 		order = "x[settings]-fc-i[recipe]-f[detailed]-u[solid-fuel]-j[energy]"
 	},
 -- optinal recipes
-	{
-		type = "bool-setting",
-		name = "bc-petroleum-gas-from-methane-gas",
-		setting_type = "startup",
-		hidden = bc_full_control,
-		default_value = bc_defaults.bc_petroleum_gas_from_methane_gas,--false,
-		order = "x[settings]-fc-i[recipe]-i[detailed-optional]-i[petroleum-gas-from-methane-gas]-b[enable]"
-	},
 	{
 		type = "int-setting",
 		name = "bc-fc-petroleum-gas-from-methane-gas-methane-gas",

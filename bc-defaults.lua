@@ -27,6 +27,7 @@ local bc_defaults = {
 	bc_fc_color_methane_gas_base = {0.56, 1.00, 0.98},--	#90FEFB	cool mint
 	bc_fc_color_methane_gas_flow = {0.88, 1.00, 1.00},--	#E0FFFF	lightcyan
 --	bc_fc_color_methane_gas_vis = {},
+	bc_fc_overwrite_stock_oil_recipe_icons = true,
 -- ================================================== bc recipes
 	bc_fc_syn_gas_coal = 1,
 	bc_fc_syn_gas_water = 10,

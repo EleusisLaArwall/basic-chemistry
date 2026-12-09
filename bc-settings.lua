@@ -78,6 +78,7 @@ if not bc_settings.bc_fc_overwrite then
 	bc_settings.bc_fc_color_natural_gas_flow = settings.startup["bc-fc-color-natural-gas-flow"].value
 	bc_settings.bc_fc_color_methane_gas_base = settings.startup["bc-fc-color-methane-gas-base"].value
 	bc_settings.bc_fc_color_methane_gas_flow = settings.startup["bc-fc-color-methane-gas-flow"].value
+	bc_settings.bc_fc_overwrite_stock_oil_recipe_icons = settings.startup["bc-fc-overwrite-stock-oil-recipe-icons"].value
 --	Base recipe changes (synthetic bar)
 	bc_settings.bc_fc_plastic_bar = settings.startup["bc-fc-plastic-bar"].value
 	bc_settings.bc_fc_electronic_circuit = settings.startup["bc-fc-electronic-circuit"].value
