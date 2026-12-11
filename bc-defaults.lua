@@ -56,9 +56,9 @@ local bc_defaults = {
 	bc_fc_solid_fuel_from_methane_gas_methane_gas = 20,
 	bc_fc_solid_fuel_from_methane_gas_solid_fuel = 1,
 	bc_fc_solid_fuel_from_methane_gas_energy = 1,
-	bc_fc_petroleum_gas_from_methane_gas_methane_gas = 30,
+	bc_fc_petroleum_gas_from_methane_gas_methane_gas = 50,
 	bc_fc_petroleum_gas_from_methane_gas_syn_gas = 10,
-	bc_fc_petroleum_gas_from_methane_gas_petroleum_gas = 10,
+	bc_fc_petroleum_gas_from_methane_gas_petroleum_gas = 20,
 	bc_fc_petroleum_gas_from_methane_gas_energy = 2,
 -- ================================================== base recipes
 	bc_fc_plastic_bar = 10,
