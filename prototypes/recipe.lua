@@ -265,6 +265,37 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 		},
 		{
 			type = "recipe",
+			name = "bc-solid-fuel-from-methane-gas",
+--			icon = "__basic-chemistry__/graphics/icons/solid-fuel-from-methane-gas.png",
+			icons = {
+				{icon="__base__/graphics/icons/solid-fuel.png"},
+				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, -8}, draw_background=true, floating=true},
+			},
+			categories = {"chemistry"},
+			subgroup = "fluid-recipes",
+			order = "b[fluid-chemistry]-c[solid-fuel-from-methane-gas]",
+			enabled = false,
+			allow_productivity = true,
+			auto_recycle = false,
+			energy_required = bc_settings.bc_fc_solid_fuel_from_methane_gas_energy,
+			ingredients =
+			{
+				{type = "fluid", name = bc_settings.bc_methane_gas_name, amount = bc_settings.bc_fc_solid_fuel_from_methane_gas_methane_gas}
+			},
+			results =
+			{
+				{type = "item", name = "solid-fuel", amount = bc_settings.bc_fc_solid_fuel_from_methane_gas_solid_fuel}
+			},
+			crafting_machine_tint =
+			{
+				primary = {0.768, 0.631, 0.768, 1.000},
+				secondary = {0.659, 0.592, 0.678, 1.000},
+				tertiary = bc_settings.bc_fc_color_methane_gas_flow,
+				quaternary = bc_settings.bc_fc_color_methane_gas_base,
+			}
+		},
+		{
+			type = "recipe",
 			name = "bc-petroleum-gas-cracking",
 --			icon = "__basic-chemistry__/graphics/icons/petroleum-gas-cracking.png",
 			icons = {
@@ -298,43 +329,12 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 				quaternary = {0.762, 0.551, 0.844, 1.000}, -- #c28cd7ff
 			}
 		},
-		{
-			type = "recipe",
-			name = "bc-solid-fuel-from-methane-gas",
---			icon = "__basic-chemistry__/graphics/icons/solid-fuel-from-methane-gas.png",
-			icons = {
-				{icon="__base__/graphics/icons/solid-fuel.png"},
-				{icon="__basic-chemistry__/graphics/icons/methane-gas-" .. bc_settings.bc_methane_gas_icon .. ".png", scale=0.25*bc_settings.bc_methane_gas_icon_scale, shift={-8, -8}, draw_background=true, floating=true},
-			},
-			categories = {"chemistry"},
-			subgroup = "fluid-recipes",
-			order = "b[fluid-chemistry]-c[solid-fuel-from-methane-gas]",
-			enabled = false,
-			allow_productivity = true,
-			auto_recycle = false,
-			energy_required = bc_settings.bc_fc_solid_fuel_from_methane_gas_energy,
-			ingredients =
-			{
-				{type = "fluid", name = bc_settings.bc_methane_gas_name, amount = bc_settings.bc_fc_solid_fuel_from_methane_gas_methane_gas}
-			},
-			results =
-			{
-				{type = "item", name = "solid-fuel", amount = bc_settings.bc_fc_solid_fuel_from_methane_gas_solid_fuel}
-			},
-			crafting_machine_tint =
-			{
-				primary = {0.768, 0.631, 0.768, 1.000},
-				secondary = {0.659, 0.592, 0.678, 1.000},
-				tertiary = bc_settings.bc_fc_color_methane_gas_flow,
-				quaternary = bc_settings.bc_fc_color_methane_gas_base,
-			}
-		}
-	}
-	)
-	if bc_settings.bc_petroleum_gas_from_methane_gas then
+--	}
+--	)
+--	if bc_settings.bc_petroleum_gas_from_methane_gas then
 --		data.raw.recipe["bc-petroleum-gas-cracking"].hidden = true
-		data:extend(
-		{
+--		data:extend(
+--		{
 			{
 				type = "recipe",
 				name = "bc-petroleum-gas-from-methane-gas",
@@ -353,6 +353,7 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 				subgroup = "fluid-recipes",
 				order = "b[fluid-chemistry]-b[v-petroleum-gas-from-methane-gas]",
 				enabled = false,
+				hidden = not bc_settings.bc_petroleum_gas_from_methane_gas,
 				allow_productivity = true,
 				energy_required = bc_settings.bc_fc_petroleum_gas_from_methane_gas_energy,
 				ingredients =
@@ -375,7 +376,7 @@ if bc_settings.bc_natural_gas or bc_settings.bc_natural_gas_from_oil then
 			}
 		}
 		)
-	end
+	--end
 end
 
 if bc_settings.bc_natural_gas_from_oil then
