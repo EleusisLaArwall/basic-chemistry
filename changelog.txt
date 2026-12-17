@@ -1,12 +1,22 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.3
-Date: 07. 12. 2026
+Date: 18. 12. 2026
+  Info:
+    - Version 0.4.0 will require FDSL as a hard dependency
+    - Version 0.4.0 will remove legacy natural gas refinement recipes
+    - Version 0.4.0 will use "Full Control" instead of "Basic Chemistry - Full Control"
+  Features:
+    - Added custom technologies
+    - Added Mod Setting to select icon for petroleum-gas and sulfuric-acid
+    - Added Mod Setting to disable stock recipe icon overwirtes
   Changes:
+    - The Mod Setting "enable petroleum-gas to methane-gas" now toggles between "petroleum-gas to methane-gas" and "methane-gas to petroleum-gas" recipe. Also made it visible without FC again
+    - Recipe "methane-gas to petroleum-gas" changed from 30→10 to 50→20.
     - Rearranged order of various recipes
     - Syn-gas-from-methane-gas is now factoriopedia_alternative of syn-gas
   Optimizations:
     - Increased animation speed for chemical-reactor
-    - Adjusted icons for syn-gas-from-methane-gas, syn-gas-from-wood and solid-fuel-from-methane-gas
+    - Adjusted various icons
     - Set minimum_temperature for steam in syn-gas-from-methane-gas and syn-gas-from-wood recipes if enabled
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.2
