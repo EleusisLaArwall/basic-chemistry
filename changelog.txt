@@ -20,12 +20,12 @@ Date: 18. 12. 2026
     - Set minimum_temperature for steam in syn-gas-from-methane-gas and syn-gas-from-wood recipes if enabled
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.2
-Date: 18. 07. 2026
+Date: 18. 10. 2026
   Bugfixes:
     - Fixed visible Extractor-pump in factoriopedia if disabled (thanks NOiZE!)
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.1
-Date: 17. 07. 2026
+Date: 17. 10. 2026
   Bugfixes:
     - Fixed compatibility error with AAI (thanks Siblis!)
     - Fixed compatibility error with SI
